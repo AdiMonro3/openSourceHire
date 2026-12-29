@@ -1,7 +1,7 @@
 # Architecture
 
 ```
-┌─ frontend (Next.js) ─────────────────────────┐
+┌─ frontend (React) ───────────────────────────┐
 │  Dashboard • Issue feed • Profile page       │
 └───────────────┬──────────────────────────────┘
                 │

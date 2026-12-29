@@ -6,17 +6,16 @@ An AI career engine that turns open-source contributions into verifiable income 
 
 ```
 openSource-Hire/
-├── frontend/          Next.js 15 web app
+├── frontend/          React (Vite) web app
 ├── backend/           FastAPI + Postgres/pgvector + Redis
 ├── cli/               `osh` CLI companion
-├── packages/shared/   Shared TS types
 ├── eval/              Thesis evaluation harness
 └── docs/              Architecture, thesis outline, maintainer pledge
 ```
 
 ## Prerequisites
 
-- Node 20+, pnpm 9+
+- Node 20.19+, pnpm 9+
 - Python 3.11+, [uv](https://docs.astral.sh/uv/) (or pip)
 - Docker + Docker Compose
 - A GitHub OAuth app (client id/secret)
